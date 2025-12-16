@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Contact — Chaimae</title>
+  <meta name="description" content="Contact Chaimae — Bookings and enquiries" />
+
+  <!-- Google Fonts (Playfair Display for headings, Inter for body) -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <nav class="nav">
+        <a href="index.html#home">Home</a>
+        <a href="about.html">About</a>
+        <a href="index.html#portfolio">Portfolio</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="contact section-bg bg-contact">
+      <div class="container contact-inner">
+        <div class="contact-info">
+          <h2>Get in touch</h2>
+          <p>For bookings and collaborations, you can reach me here or send a message using the form.</p>
+          <ul>
+            <li><strong>Email:</strong> <span class="muted">youremail@example.com</span></li>
+            <li><strong>Phone:</strong> <span class="muted">0774881504</span></li>
+            <li><strong>Instagram:</strong> <span class="muted">@modele_shymae</span></li>
+          </ul>
+        </div>
+        <form id="contactForm" class="contact-form">
+          <label for="name">Name</label>
+          <input id="name" name="name" placeholder="Your name" required>
+
+          <label for="email">Email</label>
+          <input id="email" name="email" placeholder="your@email.com" required>
+
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="6" placeholder="Tell me about your project" required></textarea>
+
+          <button type="submit" class="btn">Send message</button>
+          <p class="hint">This form opens your email client (no external service required).</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <small>© 2025 Chaimae — Model Portfolio</small>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

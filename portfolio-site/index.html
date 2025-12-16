@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Model Portfolio — Chaimae</title>
+  <meta name="description" content="Model portfolio — About, Gallery and Contact" />
+
+  <!-- Google Fonts (Playfair Display for headings, Inter for body) -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <nav class="nav">
+        <a href="index.html#home">Home</a>
+        <a href="about.html">About</a>
+        <a href="index.html#portfolio">Portfolio</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero section-bg bg-hero">
+      <div class="hero-inner container">
+        <h1 class="hero-title">El mohafide Chaimae</h1>
+        <p class="hero-sub">Modeling Portfolio — 2024 / 2025</p>
+        <a class="btn" href="#portfolio">See portfolio</a>
+      </div>
+    </section>
+
+    <!-- About section moved to about.html -->
+
+    <!-- Homepage scrollytelling -->
+    <section id="scrolly-home" class="scrolly" aria-label="Scrollytelling" tabindex="0">
+      <div class="container scrolly-inner">
+        <div class="scrolly-graphic">
+          <div class="scrolly-progress" aria-hidden="true"><div class="scrolly-progress-fill"></div></div>
+          <div class="scrolly-media" aria-label="Scrolly media">
+            <img class="scrolly-img img-dim" src="images/p2.jpg" alt="Scrolly image">
+            <div class="scrolly-headline" aria-live="polite">Featured Work</div>
+          </div>
+        </div>
+
+        <div class="scrolly-steps">
+          <div class="step" data-img="images/p2.jpg" data-title="Editorial Highlights">
+            <h3>Editorial Highlights</h3>
+            <p>A selection of standout editorials focused on mood, light and storytelling.</p>
+          </div>
+
+          <div class="step" data-img="images/p4.jpg" data-title="Runway & Shows">
+            <h3>Runway & Shows</h3>
+            <p>Notable runway looks and moments that showcase presence and movement.</p>
+          </div>
+
+          <div class="step" data-img="images/p6.jpg" data-title="Commercial Campaigns">
+            <h3>Commercial Campaigns</h3>
+            <p>Brand collaborations and lookbooks highlighting versatility across concepts.</p>
+          </div>
+
+          <div class="step" data-img="images/p1.jpg" data-title="Early Work">
+            <h3>Early Work</h3>
+            <p>Portfolio beginnings and developmental shoots showcasing growth and experimentation.</p>
+          </div>
+
+          <div class="step" data-img="images/p3.jpg" data-title="Collaborations">
+            <h3>Collaborations</h3>
+            <p>Creative partnerships with photographers, stylists, and other creatives that shaped projects.</p>
+          </div>
+
+          <div class="step" data-img="images/p5.jpg" data-title="Lookbooks">
+            <h3>Lookbooks</h3>
+            <p>Seasonal lookbooks and product shoots emphasizing adaptability and commercial presence.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="portfolio" class="portfolio section-bg bg-portfolio">
+      <div class="container">
+        <h2>Portfolio</h2>
+        <p class="small">Gallery — click an image to enlarge</p>
+        <div class="grid">
+          <img src="images/p1.jpg" alt="photo 1" loading="lazy" class="grid-item">
+          <img src="images/p2.jpg" alt="photo 2" loading="lazy" class="grid-item">
+          <img src="images/p3.jpg" alt="photo 3" loading="lazy" class="grid-item">
+          <img src="images/p4.jpg" alt="photo 4" loading="lazy" class="grid-item">
+          <img src="images/p5.jpg" alt="photo 5" loading="lazy" class="grid-item">
+          <img src="images/p6.jpg" alt="photo 6" loading="lazy" class="grid-item">
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact section moved to contact.html -->
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <small>© 2025 Chaimae — Model Portfolio</small>
+    </div>
+  </footer>
+
+  <!-- Lightbox modal -->
+  <div id="lightbox" class="lightbox" aria-hidden="true">
+    <button id="lbClose" class="lb-close">✕</button>
+    <img id="lbImg" src="" alt=""> 
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
